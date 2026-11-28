@@ -7,9 +7,9 @@ To contribute, please create a pull request or an issue at the accompanying [Gi
 Contents:
 
 - [WSOP.com](https://www.wsop.com/), old website ([wsop.com](wsop.com), last updated on December 26, 2024)
-  - [Results](https://www.wsop.com/tournaments/results/) of 9,958 events.
-  - [Prize pool (payouts)](https://www.wsop.com/tournaments/payouts/) of 5,018 events.
-  - [Chip counts](https://www.wsop.com/tournaments/chipcounts/) of 1,809 events.
+  - Results of 9,958 events.
+  - Prize pool (payouts) of 5,018 events.
+  - Chip counts of 1,809 events.
 - [PokerNews](https://www.pokernews.com/) ([pokernews2](pokernews2), last updated on November 28, 2026)
   - Chip counts of 4,235 events (12,819 days).
   - Payouts of 4,785 events.
