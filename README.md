@@ -17,6 +17,12 @@ Contents:
 - [PokerNews](https://www.pokernews.com/), old layout ([pokernews](pokernews), last updated on December 30, 2024)
   - Chip counts of 3,610 events.
   - Payouts of 4,024 events.
+- [Asian Poker Tour](https://www.theasianpokertour.com/) ([apt](apt), last updated on November 28, 2026)
+  - Chip counts of 551 events (flights and days).
+  - Payouts of 2,682 events (flights and days).
+- [Mid-States Poker Tour](https://msptpoker.com/) ([mspt](mspt), last updated on November 28, 2026)
+  - Chip counts of 222 events (823 days).
+  - Payouts of 429 events.
 
 Citing
 ------
