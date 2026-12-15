@@ -6,10 +6,18 @@ To contribute, please create a pull request or an issue at the accompanying [Gi
 
 Contents:
 
+- [WSOP.com](https://www.wsop.com/) ([wsop2](wsop2), last updated on December 14, 2026)
+  - 10,571 events and scheduled flights.
+  - Chip counts from live reports for 153 events.
+  - Results and payouts of 10,101 events.
 - [WSOP.com](https://www.wsop.com/), old website ([wsop.com](wsop.com), last updated on December 26, 2024)
   - Results of 9,958 events.
   - Prize pool (payouts) of 5,018 events.
   - Chip counts of 1,809 events.
+- [World Poker Tour](https://www.worldpokertour.com/) ([wpt](wpt), last updated on December 14, 2026)
+  - 965 event URLs.
+  - Chip counts of 574 events (2,878 days and flights).
+  - Payouts of 835 events.
 - [PokerNews](https://www.pokernews.com/) ([pokernews2](pokernews2), last updated on November 28, 2026)
   - Chip counts of 4,235 events (12,819 days).
   - Payouts of 4,785 events.
@@ -23,6 +31,14 @@ Contents:
 - [Mid-States Poker Tour](https://msptpoker.com/) ([mspt](mspt), last updated on November 28, 2026)
   - Chip counts of 222 events (823 days).
   - Payouts of 429 events.
+- [SoMuchPoker](https://somuchpoker.com/) ([somuchpoker](somuchpoker), last updated on December 14, 2026)
+  - 13,497 event URLs and 19,923 scheduled days and flights.
+  - Chip counts from live reports for 16 events (37 days and flights).
+  - Payouts of 8,549 events.
+- [LivePoker](https://live-poker.com/) ([live-poker](live-poker), last updated on December 14, 2026)
+  - 13,898 events.
+  - Chip counts of 1,847 events (3,800 days and flights).
+  - Payouts of 10,313 events.
 
 Citing
 ------
